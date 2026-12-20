@@ -552,6 +552,7 @@
 
 ### Database
 
+- [psrockstar098/BEAT](https://github.com/psrockstar098/BEAT) - Erlang-class actors, distribution and self-healing in Zig; single/multi/VM modes, JS and Python SDKs.
 - [Axion](https://github.com/YUX/axion) - High-Performance, Embeddable Storage Engine for Zig & SQLite.
 - [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) - The distributed financial accounting database designed for mission critical safety and performance. [tigerbeetle.com](https://tigerbeetle.com/).
 - [vrischmann/zig-sqlite](https://github.com/vrischmann/zig-sqlite) - Zig-SQLite is a small wrapper around SQLite's C API, making it easier to use with Zig.
